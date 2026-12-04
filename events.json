@@ -1,0 +1,96 @@
+{
+ "version": 1,
+ "updated": 1796428621629,
+ "events": [
+  {
+   "day": "2026-11-30",
+   "at": 1796000700000,
+   "currency": "JPY",
+   "impact": "high",
+   "title": "BOJ Gov Ueda Speaks",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "day": "2026-11-30",
+   "at": 1796045400000,
+   "currency": "CAD",
+   "impact": "high",
+   "title": "GDP m/m",
+   "forecast": "-0.1%",
+   "previous": "0.0%"
+  },
+  {
+   "day": "2026-12-01",
+   "at": 1796112900000,
+   "currency": "AUD",
+   "impact": "high",
+   "title": "RBA Gov Bullock Speaks",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "day": "2026-12-02",
+   "at": 1796171400000,
+   "currency": "AUD",
+   "impact": "high",
+   "title": "GDP q/q",
+   "forecast": "0.5%",
+   "previous": "0.4%"
+  },
+  {
+   "day": "2026-12-02",
+   "at": 1796196600000,
+   "currency": "CHF",
+   "impact": "high",
+   "title": "CPI m/m",
+   "forecast": "-0.2%",
+   "previous": "0.2%"
+  },
+  {
+   "day": "2026-12-04",
+   "at": 1796391000000,
+   "currency": "CAD",
+   "impact": "high",
+   "title": "Employment Change",
+   "forecast": "19.2K",
+   "previous": "-4.7K"
+  },
+  {
+   "day": "2026-12-04",
+   "at": 1796391000000,
+   "currency": "CAD",
+   "impact": "high",
+   "title": "Unemployment Rate",
+   "forecast": "6.7%",
+   "previous": "6.7%"
+  },
+  {
+   "day": "2026-12-04",
+   "at": 1796391000000,
+   "currency": "USD",
+   "impact": "high",
+   "title": "Average Hourly Earnings m/m",
+   "forecast": "0.3%",
+   "previous": "0.4%"
+  },
+  {
+   "day": "2026-12-04",
+   "at": 1796391000000,
+   "currency": "USD",
+   "impact": "high",
+   "title": "Non-Farm Employment Change",
+   "forecast": "92K",
+   "previous": "165K"
+  },
+  {
+   "day": "2026-12-04",
+   "at": 1796391000000,
+   "currency": "USD",
+   "impact": "high",
+   "title": "Unemployment Rate",
+   "forecast": "4.1%",
+   "previous": "4.1%"
+  }
+ ]
+}

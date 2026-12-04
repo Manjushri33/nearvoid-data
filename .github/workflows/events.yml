@@ -1,0 +1,29 @@
+name: events
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: events
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node update-events.mjs
+      # a commit every run, `updated` changes each time: it also keeps GitHub from switching the schedule off
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add events.json
+          git commit -m "events: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
+      - run: curl -fsS https://purge.jsdelivr.net/gh/Manjushri33/nearvoid-data@main/events.json
