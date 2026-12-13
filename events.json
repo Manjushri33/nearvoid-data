@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1797136472343,
+ "updated": 1797198449099,
  "events": [
   {
    "day": "2026-11-30",
@@ -298,6 +298,195 @@
    "title": "GDP m/m",
    "forecast": "0.1%",
    "previous": "0.2%"
+  },
+  {
+   "day": "2026-12-14",
+   "at": 1797255000000,
+   "currency": "CAD",
+   "impact": "high",
+   "title": "CPI m/m",
+   "forecast": "-0.4%",
+   "previous": "0.2%"
+  },
+  {
+   "day": "2026-12-14",
+   "at": 1797255000000,
+   "currency": "CAD",
+   "impact": "high",
+   "title": "Median CPI y/y",
+   "forecast": "2.1%",
+   "previous": "2.0%"
+  },
+  {
+   "day": "2026-12-14",
+   "at": 1797255000000,
+   "currency": "CAD",
+   "impact": "high",
+   "title": "Trimmed CPI y/y",
+   "forecast": "1.9%",
+   "previous": "1.8%"
+  },
+  {
+   "day": "2026-12-15",
+   "at": 1797318000000,
+   "currency": "GBP",
+   "impact": "high",
+   "title": "Unemployment Rate",
+   "forecast": "4.6%",
+   "previous": "4.6%"
+  },
+  {
+   "day": "2026-12-15",
+   "at": 1797341400000,
+   "currency": "USD",
+   "impact": "high",
+   "title": "Core PPI m/m",
+   "forecast": "0.2%",
+   "previous": "0.3%"
+  },
+  {
+   "day": "2026-12-15",
+   "at": 1797341400000,
+   "currency": "USD",
+   "impact": "high",
+   "title": "PPI m/m",
+   "forecast": "-0.2%",
+   "previous": "0.3%"
+  },
+  {
+   "day": "2026-12-16",
+   "at": 1797404400000,
+   "currency": "GBP",
+   "impact": "high",
+   "title": "CPI y/y",
+   "forecast": "3.7%",
+   "previous": "3.6%"
+  },
+  {
+   "day": "2026-12-16",
+   "at": 1797427800000,
+   "currency": "USD",
+   "impact": "high",
+   "title": "Core Retail Sales m/m",
+   "forecast": "-0.1%",
+   "previous": "0.6%"
+  },
+  {
+   "day": "2026-12-16",
+   "at": 1797427800000,
+   "currency": "USD",
+   "impact": "high",
+   "title": "Retail Sales m/m",
+   "forecast": "0.0%",
+   "previous": "0.2%"
+  },
+  {
+   "day": "2026-12-16",
+   "at": 1797457500000,
+   "currency": "NZD",
+   "impact": "high",
+   "title": "GDP q/q",
+   "forecast": "0.5%",
+   "previous": "0.2%"
+  },
+  {
+   "day": "2026-12-17",
+   "at": 1797467400000,
+   "currency": "AUD",
+   "impact": "high",
+   "title": "Employment Change",
+   "forecast": "20.5K",
+   "previous": "-43.5K"
+  },
+  {
+   "day": "2026-12-17",
+   "at": 1797467400000,
+   "currency": "AUD",
+   "impact": "high",
+   "title": "Unemployment Rate",
+   "forecast": "4.9%",
+   "previous": "4.9%"
+  },
+  {
+   "day": "2026-12-17",
+   "at": 1797508800000,
+   "currency": "GBP",
+   "impact": "high",
+   "title": "Monetary Policy Summary",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "day": "2026-12-17",
+   "at": 1797508800000,
+   "currency": "GBP",
+   "impact": "high",
+   "title": "MPC Official Bank Rate Votes",
+   "forecast": "6-0-3",
+   "previous": "9-0-0"
+  },
+  {
+   "day": "2026-12-17",
+   "at": 1797508800000,
+   "currency": "GBP",
+   "impact": "high",
+   "title": "Official Bank Rate",
+   "forecast": "4.25%",
+   "previous": "4.00%"
+  },
+  {
+   "day": "2026-12-17",
+   "at": 1797513300000,
+   "currency": "EUR",
+   "impact": "high",
+   "title": "Main Refinancing Rate",
+   "forecast": "2.90%",
+   "previous": "2.65%"
+  },
+  {
+   "day": "2026-12-17",
+   "at": 1797513300000,
+   "currency": "EUR",
+   "impact": "high",
+   "title": "Monetary Policy Statement",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "day": "2026-12-17",
+   "at": 1797515100000,
+   "currency": "EUR",
+   "impact": "high",
+   "title": "ECB Press Conference",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "day": "2026-12-18",
+   "at": 1797564600000,
+   "currency": "JPY",
+   "impact": "high",
+   "title": "BOJ Policy Rate",
+   "forecast": "<1.50%",
+   "previous": "<1.25%"
+  },
+  {
+   "day": "2026-12-18",
+   "at": 1797564600000,
+   "currency": "JPY",
+   "impact": "high",
+   "title": "Monetary Policy Statement",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "day": "2026-12-18",
+   "at": 1797575400000,
+   "currency": "JPY",
+   "impact": "high",
+   "title": "BOJ Press Conference",
+   "forecast": "",
+   "previous": ""
   }
  ]
 }
