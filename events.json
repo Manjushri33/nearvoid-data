@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1797410362202,
+ "updated": 1797455342480,
  "events": [
   {
    "day": "2026-11-30",
@@ -395,7 +395,7 @@
    "currency": "AUD",
    "impact": "high",
    "title": "Employment Change",
-   "forecast": "23.0K",
+   "forecast": "21.5K",
    "previous": "-43.5K"
   },
   {
