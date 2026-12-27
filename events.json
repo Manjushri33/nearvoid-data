@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798322225929,
+ "updated": 1798350781281,
  "events": [
   {
    "day": "2026-11-30",
@@ -521,6 +521,15 @@
    "currency": "JPY",
    "impact": "high",
    "title": "BOJ Gov Ueda Speaks",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "day": "2026-12-30",
+   "at": 1798657200000,
+   "currency": "USD",
+   "impact": "high",
+   "title": "FOMC Meeting Minutes",
    "forecast": "",
    "previous": ""
   }
